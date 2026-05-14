@@ -1,0 +1,10 @@
+<html>
+<body>
+    <pre id="json"></pre>
+    <script>
+        const jsonObject = {"name": "john", "age": 30, "city": " New York"};
+        const formattedjson = JSON.stringify(jsonObject, null, 4);
+        document.getElementById("json").textContent = formattedjson;
+    </script>
+</body>
+</html>
